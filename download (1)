@@ -1,0 +1,11 @@
+# Local editor and build outputs
+.vscode/
+.idea/
+*.hex
+*.elf
+*.bin
+*.o
+*.obj
+*.log
+.DS_Store
+Thumbs.db
