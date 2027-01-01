@@ -1,4 +1,5 @@
-# SORTEX Dual-Robot Box Sorting (ROBOFEST'26 By NIT SURATKAL)
+# ROBOFEST'26 By NIT SURATKAL
+# SORTEX Dual-Robot Box Sorting 
 
 ![SORTEX arena concept](assets/arena-overview.png)
 
