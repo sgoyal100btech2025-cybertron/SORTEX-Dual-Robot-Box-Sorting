@@ -46,7 +46,7 @@ Arduino-style controllers for a two-robot box sorting challenge. **Experimental 
 Prototype / needs simulator calibration. Do not describe this as a maximum-score or competition-validated implementation.
 
 ## Credits
-Project implementation and experiments: Shubham. Documentation and prototype organization assisted by Microsoft Copilot.
+Project implementation and experiments. Documentation and prototype organization assisted by Microsoft Copilot.
 
 ## License
 No open-source license has been selected. Add a LICENSE file only after deciding the terms under which others may reuse the code.
@@ -54,5 +54,4 @@ No open-source license has been selected. Add a LICENSE file only after deciding
 ## C++ source files
 The `.cpp` files use Arduino APIs and must be built in an Arduino-compatible environment. For SORTEX playground, copy their content into the respective Main code editors.
 
-## Image credits
-Visual in this file was generated with Microsoft Copilot.
+
